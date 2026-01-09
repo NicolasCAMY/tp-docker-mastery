@@ -31,6 +31,8 @@ services:
       context: ./backend # Construit l'image à partir du Dockerfile dans le dossier backend
     env_file:
       - .env
+    environment:        # <---(Solution IA Formateur pour faire des modifs sans couper les services)
+      - FLASK_DEBUG=1
     networks:
       - backend
       - frontend # Connecté aux deux réseaux pour faire le pont entre le proxy et la DB

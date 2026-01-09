@@ -22,7 +22,7 @@ def hello():
     db_version = cur.fetchone()
     cur.close()
     conn.close()
-    return f"🚀 Bravo ! L'API de Nicolas est connectée à : {db_version}"
+    return f"🚀 Félicitations (test de changements) ! L'API de Nicolas est connectée à : {db_version}"
 
 if __name__ == "__main__":
     app.run(host='0.0.0.0', port=5000)
